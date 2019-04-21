@@ -2,3 +2,23 @@
 
 純Windowsではどうにもならんので、WSL環境でビルドします。  
 その最、Android SDK/NDKをWindows向けのパッケージで入れた場合Linux向けのバイナリが入ってないので、別途Linux向けパッケージを落としてtoolchainsを上書きする。
+
+クロスコンパイル用のバイナリはr19cではstandalone toolchainを作らなくても良くなった。以下をPATHに通せば(あとは適切なhost tripleを指定すれば)OK
+
+```
+$ANDROID_NDK/toolchains/llvm/prebuilt/linux-x86_64/bin
+```
+
+### expatをビルドする
+
+http://d.hatena.ne.jp/android-memo/20130930
+
+### freetype2をビルドする
+
+
+
+### libpng16をビルドする
+
+
+
+### harfbuzzをビルドする
