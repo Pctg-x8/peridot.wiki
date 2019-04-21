@@ -31,7 +31,8 @@ https://sourceforge.net/projects/freetype/files/freetype2/2.10.0/
 
 下のharfbuzzのconfigureでオフればいいんだけど、一応オンにしておきたいのでこれも別途ビルド
 
-https://github.com/unicode-org/icu/releases から最新のicu4cのソースコードを落としてきて、icu/sourceのなかでconfigure->make->make installする。階層が一個深くなってるので注意
+https://github.com/unicode-org/icu/releases から最新のicu4cのソースコードを落としてきて、icu/sourceのなかでconfigure->make->make installする。階層が一個深くなってるので注意  
+あと、一回適当なprefixつけてビルド走らせないとconfig/icucross.mkが生成されないみたいでクロスコンパイル指定ができないので注意する
 
 ### harfbuzzをビルドする
 
