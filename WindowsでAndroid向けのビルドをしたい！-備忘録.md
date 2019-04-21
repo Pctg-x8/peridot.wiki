@@ -19,7 +19,8 @@ http://d.hatena.ne.jp/android-memo/20130930
 
 https://sourceforge.net/projects/freetype/files/freetype2/2.10.0/
 
-最初はharfbuzzをオフ(`--with-harfbuzz=no`)にしてビルドして、harfbuzzが出来上がったらそれを使ってfreetypeをリビルドする
+最初はharfbuzzをオフ(`--with-harfbuzz=no`)にしてビルドして、harfbuzzが出来上がったらそれを使ってfreetypeをリビルドする  
+harfbuzzは何も指定しないとlinux側にあるharfbuzzが使われてそうな印象なので、HARFBUZZ_LIBSとHARFBUZZ_CFLAGSを必ず指定する
 
 ### libpng16をビルドする
 
