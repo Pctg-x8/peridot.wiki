@@ -29,5 +29,5 @@ http://d.hatena.ne.jp/android-memo/20130930
 
 ソースコード: https://www.freedesktop.org/software/harfbuzz/release/
 
-前提としてglib-2.0が必要  
+前提としてglib-2.0が必要 [Git](https://gitlab.gnome.org/GNOME/glib.git/)  
 これもconfigure->make->make installでOK
