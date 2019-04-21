@@ -38,5 +38,5 @@ https://github.com/unicode-org/icu/releases から最新のicu4cのソースコ�
 
 ソースコード: https://www.freedesktop.org/software/harfbuzz/release/
 
-前提としてglib-2.0が必要 [Git](https://gitlab.gnome.org/GNOME/glib.git/)  
+glib-2.0は不要なので、`--with-glib=no`をつけてconfigureする  
 これもconfigure->make->make installでOK
