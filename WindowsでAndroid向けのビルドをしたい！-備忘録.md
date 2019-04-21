@@ -26,3 +26,7 @@ http://d.hatena.ne.jp/android-memo/20130930
 通常のconfigure->make->make installの順でOK
 
 ### harfbuzzをビルドする
+
+ソースコード: https://www.freedesktop.org/software/harfbuzz/release/
+
+これもconfigure->make->make installでOK
