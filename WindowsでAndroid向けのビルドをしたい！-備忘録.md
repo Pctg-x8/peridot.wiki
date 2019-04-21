@@ -9,7 +9,7 @@
 $ANDROID_NDK/toolchains/llvm/prebuilt/linux-x86_64/bin
 ```
 
-ARM64 Androidのhost tripleは`aarch64-linux-android`
+ARM64 Androidのhost tripleは`aarch64-linux-android` ただしclangはこれだと見つけられない(末尾にAPI Levelを指定する必要がある)
 
 ### expatをビルドする
 
