@@ -9,6 +9,8 @@
 $ANDROID_NDK/toolchains/llvm/prebuilt/linux-x86_64/bin
 ```
 
+ARM64 Androidのhost tripleは`aarch64-linux-android`
+
 ### expatをビルドする
 
 http://d.hatena.ne.jp/android-memo/20130930
@@ -20,5 +22,7 @@ http://d.hatena.ne.jp/android-memo/20130930
 ### libpng16をビルドする
 
 ソースコード: https://sourceforge.net/projects/libpng/files/libpng16/
+
+通常のconfigure->make->make installの順でOK
 
 ### harfbuzzをビルドする
