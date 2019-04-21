@@ -19,6 +19,6 @@ http://d.hatena.ne.jp/android-memo/20130930
 
 ### libpng16をビルドする
 
-
+ソースコード: https://sourceforge.net/projects/libpng/files/libpng16/
 
 ### harfbuzzをビルドする
