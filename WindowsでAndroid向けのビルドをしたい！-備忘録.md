@@ -29,6 +29,8 @@ https://sourceforge.net/projects/freetype/files/freetype2/2.10.0/
 
 ### ICUをビルドする
 
+使わなくても良さそうなのでオフります(`--with-icu=no`) 以下は備忘録
+
 下のharfbuzzのconfigureでオフればいいんだけど、一応オンにしておきたいのでこれも別途ビルド
 
 https://github.com/unicode-org/icu/releases から最新のicu4cのソースコードを落としてきて、icu/sourceのなかでconfigure->make->make installする。階層が一個深くなってるので注意  
