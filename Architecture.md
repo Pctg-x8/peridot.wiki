@@ -2,7 +2,7 @@ Peridot Engine(旧名称: Interlude 2、以下「Peridot」)とは、マイク�
 
 ## 層について
 
-[概略図]()
+![概略図](wiki/images/peridot_arch.png)
 
 ### BaseEngine
 
