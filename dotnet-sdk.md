@@ -1,7 +1,4 @@
 # インストール
 
-次のページに従う: https://docs.microsoft.com/ja-jp/dotnet/core/tools/dotnet-install-script
-
-```bash
-$ curl -sSL https://dot.net/v1/dotnet-install.sh | bash /dev/stdin
-```
+基本邸に.NET SDKを普通に落とせばいいです。
+`dotnet-install`はCI用なので手元の開発環境で入れると設定が面倒
